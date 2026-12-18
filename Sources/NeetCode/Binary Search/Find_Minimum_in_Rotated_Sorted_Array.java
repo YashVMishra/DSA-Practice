@@ -8,6 +8,8 @@ public class Find_Minimum_in_Rotated_Sorted_Array {
         System.out.println(findMinSorting(nums));
     }
 
+    // YT Video - https://www.youtube.com/watch?v=Jin6vO0MdzY
+
     // simple approach of iterating over the array and finding the min
     public static int findMin(int[] nums) {
         int minElement = Integer.MAX_VALUE;
@@ -22,12 +24,10 @@ public class Find_Minimum_in_Rotated_Sorted_Array {
     // simple approach of sorting the array and returning the first element
     public static int findMinSorting(int[] nums) {
         Arrays.sort(nums);
-
         return nums[0];
     }
 
-    // YT Video - https://www.youtube.com/watch?v=Jin6vO0MdzY
-    // simple approach of sorting the array and returning the first element
+    // binary search approach
     public static int findMinBinarySearch(int[] nums) {
         int left = 0;
         int right = nums.length - 1;
