@@ -1,0 +1,23 @@
+# Compiled Java class files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories (Maven & Gradle)
+target/
+build/
+out/
+.gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode
